@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>CourseHub</title>
+<link rel="stylesheet" href="style.css">
+<style>
+</style>
+</head>
+<body>
+
+<input type="radio" name="page" id="p-home"    checked/>
+<input type="radio" name="page" id="p-courses"/>
+<input type="radio" name="page" id="p-add"/>
+<input type="radio" name="page" id="p-contact"/>
+
+<header>
+  <div class="logo">📚 CourseHub</div>
+  <nav>
+    <label for="p-home"    id="lbl-home">Home</label>
+    <label for="p-courses" id="lbl-courses">My Courses</label>
+    <label for="p-add"     id="lbl-add">Add Course</label>
+    <label for="p-contact" id="lbl-contact">Contact</label>
+  </nav>
+</header>
+
+<main>
+
+  <div class="page" id="page-home">
+    <div class="hero">
+      <h1>Manage Your <span>Courses</span><br/>All in One Place</h1>
+      <p>Keep track of your courses, instructors, credit hours, simple and organized.</p>
+      <label for="p-courses" class="lbtn">View My Courses</label>
+      <label for="p-add"     class="lbtn lbtn-outline">Add a Course</label>
+    </div>
+
+    <div class="stats">
+      <div class="scard"><h3>6</h3><p>Courses Enrolled</p></div>
+      <div class="scard"><h3>18</h3><p>Credit Hours</p></div>
+      <div class="scard"><h3>A</h3><p>Current GPA</p></div>
+    </div>
+  </div>
+
+  <div class="page" id="page-courses">
+    <div class="ptitle">My Courses</div>
+    <div class="psub">All enrolled courses this semester</div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th><th>Course Name</th><th>Instructor</th>
+            <th>Credit Hours</th><th>Department</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td><td>Maths II</td><td>Dr. Amr khaled</td><td>3</td>
+            <td><span class="badge bb">math</span></td>
+           
+            
+          </tr>
+          <tr>
+            <td>2</td><td>programing language I</td><td>Dr. Ahmed badawy</td><td>3</td>
+            <td><span class="badge bb">CS</span></td>
+            
+            
+          </tr>
+          <tr>
+            <td>3</td><td>Internet Technology</td><td>Dr. mahmoud el kholy</td><td>3</td>
+            <td><span class="badge bb">CS</span></td>
+            
+          </tr>
+          <tr>
+            <td>4</td><td>Electronics</td><td>Dr. Zakarya abdelaziz</td><td>3</td>
+            <td><span class="badge bb">CS</span></td>
+            
+          </tr>
+          <tr>
+            <td>5</td><td> Stats II</td><td>Dr. Yousef allam</td><td>3</td>
+            <td><span class="badge bb">Math</span></td>
+            
+          </tr>
+          <tr>
+            <td>6</td><td>Discret Math</td><td>Dr. Rokaya motaz</td><td>3</td>
+            <td><span class="badge bb">Math</span></td>
+         
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="page" id="page-add">
+    <div class="ptitle">Add a New Course</div>
+    <div class="psub">Fill in the details below</div>
+
+    <div class="card">
+      <form>
+        <div class="fg">
+          <label>Course Name</label>
+          <input type="text" placeholder="e.g. Internet Technology" required/>
+        </div>
+        <div class="row">
+          <div class="fg">
+            <label>Instructor</label>
+            <input type="text" placeholder="e.g. Dr. Amr" required/>
+          </div>
+          <div class="fg">
+            <label>Credit Hours</label>
+            <select>
+              <option value="" disabled selected>Select</option>
+              <option>1 Hour</option><option>2 Hours</option>
+              <option>3 Hours</option><option>4 Hours</option>
+            </select>
+          </div>
+        </div>
+        <div class="row">
+          <div class="fg">
+            <label>Department</label>
+            <input type="text" placeholder="e.g. Computer Science"/>
+          </div>
+        </div>
+        <button type="submit" class="sbtn">Add Course</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="page" id="page-contact">
+    <div class="ptitle">Contact Us</div>
+    <div class="psub">We'd like to hear from you</div>
+
+    <div class="cgrid">
+      <div class="cinfo">
+        <h2>Get in Touch</h2>
+        <p>Have a question or suggestion? Fill out the form and we'll get back to you within 24 hours.</p>
+        <div class="citem"><div class="cicon">📧</div><span>Amrkhaled24@gmail.com</span></div>
+        <div class="citem"><div class="cicon">📞</div><span>+20 1098223534</span></div>
+        <div class="citem"><div class="cicon">📍</div><span>Faculty of Computers and Information, Helwan University</span></div>
+        <div class="citem"><div class="cicon">🕐</div><span>Sun – Thu, 9 AM – 5 PM</span></div>
+      </div>
+
+      <div class="card">
+        <form>
+          <div class="fg">
+            <label>Your Name</label>
+            <input type="text" placeholder="Full name" required/>
+          </div>
+          <div class="fg">
+            <label>Email</label>
+            <input type="email" placeholder="you@example.com" required/>
+          </div>
+          <div class="fg">
+            <label>Subject</label>
+            <input type="text" placeholder="Subject" required/>
+          </div>
+          <div class="fg">
+            <label>Message</label>
+            <textarea placeholder="Your message..." required></textarea>
+          </div>
+          <button type="submit" class="sbtn">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>© 2025 CourseHub — Personal Course Organizer</footer>
+
+</body>
+</html>
